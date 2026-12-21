@@ -1,0 +1,212 @@
+[
+    {
+        "id": 1,
+        "name": "Margherita Pizza",
+        "category": "Fast Food",
+        "price": 199,
+        "rating": 4.5
+    },
+    {
+        "id": 2,
+        "name": "Veg Burger",
+        "category": "Fast Food",
+        "price": 129,
+        "rating": 4.3
+    },
+    {
+        "id": 3,
+        "name": "Paneer Tikka Pizza",
+        "category": "Fast Food",
+        "price": 249,
+        "rating": 4.7
+    },
+    {
+        "id": 4,
+        "name": "Cheese Burst Pizza",
+        "category": "Fast Food",
+        "price": 299,
+        "rating": 4.8
+    },
+    {
+        "id": 5,
+        "name": "Veg Cheese Burger",
+        "category": "Fast Food",
+        "price": 159,
+        "rating": 4.5
+    },
+    {
+        "id": 6,
+        "name": "French Fries",
+        "category": "Fast Food",
+        "price": 89,
+        "rating": 4.1
+    },
+    {
+        "id": 7,
+        "name": "Veg Biryani",
+        "category": "Indian",
+        "price": 149,
+        "rating": 4.4
+    },
+    {
+        "id": 8,
+        "name": "Paneer Butter Masala",
+        "category": "Indian",
+        "price": 189,
+        "rating": 4.6
+    },
+    {
+        "id": 9,
+        "name": "Dal Tadka",
+        "category": "Indian",
+        "price": 129,
+        "rating": 4.3
+    },
+    {
+        "id": 10,
+        "name": "Chole Bhature",
+        "category": "Indian",
+        "price": 119,
+        "rating": 4.5
+    },
+    {
+        "id": 11,
+        "name": "Veg Thali",
+        "category": "Indian",
+        "price": 199,
+        "rating": 4.7
+    },
+    {
+        "id": 12,
+        "name": "Masala Dosa",
+        "category": "South Indian",
+        "price": 99,
+        "rating": 4.6
+    },
+    {
+        "id": 13,
+        "name": "Plain Dosa",
+        "category": "South Indian",
+        "price": 79,
+        "rating": 4.3
+    },
+    {
+        "id": 14,
+        "name": "Idli Sambar",
+        "category": "South Indian",
+        "price": 89,
+        "rating": 4.4
+    },
+    {
+        "id": 15,
+        "name": "Vada Sambar",
+        "category": "South Indian",
+        "price": 79,
+        "rating": 4.2
+    },
+    {
+        "id": 16,
+        "name": "White Sauce Pasta",
+        "category": "Italian",
+        "price": 179,
+        "rating": 4.5
+    },
+    {
+        "id": 17,
+        "name": "Red Sauce Pasta",
+        "category": "Italian",
+        "price": 169,
+        "rating": 4.4
+    },
+    {
+        "id": 18,
+        "name": "Arrabbiata Pasta",
+        "category": "Italian",
+        "price": 199,
+        "rating": 4.6
+    },
+    {
+        "id": 19,
+        "name": "Veg Lasagna",
+        "category": "Italian",
+        "price": 249,
+        "rating": 4.7
+    },
+    {
+        "id": 20,
+        "name": "Cold Coffee",
+        "category": "Beverage",
+        "price": 99,
+        "rating": 4.2
+    },
+    {
+        "id": 21,
+        "name": "Chocolate Shake",
+        "category": "Beverage",
+        "price": 129,
+        "rating": 4.5
+    },
+    {
+        "id": 23,
+        "name": "Fresh Lime Soda",
+        "category": "Beverage",
+        "price": 69,
+        "rating": 4.1
+    },
+    {
+        "id": 24,
+        "name": "Chocolate Ice Cream",
+        "category": "Dessert",
+        "price": 79,
+        "rating": 4.4
+    },
+    {
+        "id": 25,
+        "name": "Vanilla Ice Cream",
+        "category": "Dessert",
+        "price": 69,
+        "rating": 4.2
+    },
+    {
+        "id": 26,
+        "name": "Brownie",
+        "category": "Dessert",
+        "price": 109,
+        "rating": 4.6
+    },
+    {
+        "id": 27,
+        "name": "Gulab Jamun",
+        "category": "Dessert",
+        "price": 89,
+        "rating": 4.5
+    },
+    {
+        "id": 28,
+        "name": "Paneer Roll",
+        "category": "Snacks",
+        "price": 119,
+        "rating": 4.4
+    },
+    {
+        "id": 29,
+        "name": "Veg Sandwich",
+        "category": "Snacks",
+        "price": 99,
+        "rating": 4.3
+    },
+    {
+        "id": 30,
+        "name": "Cheese Garlic Bread",
+        "category": "Snacks",
+        "price": 139,
+        "rating": 4.6
+    },
+    {
+        "id": 31,
+        "name": "freid rice",
+        "category": "indian",
+        "price": 140,
+        "rating": 4.3
+    }
+]

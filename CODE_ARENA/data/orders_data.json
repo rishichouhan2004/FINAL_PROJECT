@@ -1,0 +1,30 @@
+[
+    {
+        "order_id": 7275,
+        "order_date": "28 September 2026",
+        "order_time": "03:24 PM",
+        "customer": {
+            "name": "rishi",
+            "mobile": "8955",
+            "email": "ajaylodhi677@gmail.com",
+            "address": "nand bag"
+        },
+        "items": [
+            {
+                "id": 4,
+                "name": "Cheese Burst Pizza",
+                "category": "Fast Food",
+                "price": 299,
+                "rating": 4.8,
+                "quantity": 5
+            }
+        ],
+        "subtotal": 1495,
+        "discount_percent": 20,
+        "discount_amount": 299.0,
+        "delivery_charge": 40,
+        "total": 1236.0,
+        "status": "Order Placed",
+        "delivery_status": "Pending"
+    }
+]
